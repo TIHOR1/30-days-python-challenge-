@@ -1,4 +1,4 @@
-CONDITIONALS
+CONDITIONALS(IF, ELSE, ELIF)
 
 a = 3
 if a > 0:
